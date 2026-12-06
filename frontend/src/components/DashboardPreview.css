@@ -1,0 +1,46 @@
+.dashboard-preview{
+    background:#111827;
+    color:white;
+    text-align:center;
+    padding:90px 40px;
+}
+
+.dashboard-preview h2{
+    font-size:42px;
+}
+
+.dashboard-preview p{
+    color:#cbd5e1;
+    margin:20px 0 60px;
+}
+
+.dashboard-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+    max-width:1100px;
+    margin:auto;
+}
+
+.dashboard-card{
+    background:#1f2937;
+    padding:45px;
+    border-radius:15px;
+    transition:.3s;
+}
+
+.dashboard-card:hover{
+    transform:translateY(-10px);
+}
+
+.dashboard-icon{
+    font-size:50px;
+    color:#3b82f6;
+    margin-bottom:20px;
+}
+
+.dashboard-card h1{
+    margin-top:20px;
+    color:#60a5fa;
+    font-size:50px;
+}

@@ -1,0 +1,24 @@
+.stats{
+    background:#0f172a;
+    color:white;
+    padding:90px 40px;
+    display:flex;
+    justify-content:center;
+    gap:80px;
+    flex-wrap:wrap;
+}
+
+.stat{
+    text-align:center;
+}
+
+.stat h2{
+    color:#3b82f6;
+    font-size:60px;
+    margin-bottom:10px;
+}
+
+.stat p{
+    color:#d1d5db;
+    font-size:18px;
+}
